@@ -1,6 +1,6 @@
 # GET `/`
 
-<a href="https://ocr-example.herokuapp.com/"><img src="./assets/page-image.png" height="200px" /></a>
+<a href="https://ocr-example.herokuapp.com/"><img src="../../assets/page-image.png" height="200px" /></a>
 
 # POST `/file`
 
