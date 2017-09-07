@@ -1,8 +1,12 @@
 # GET `/`
 
+- Render working example page with GUI
+
 <a href="https://ocr-example.herokuapp.com/"><img src="https://github.com/otiai10/ocrserver/blob/master/assets/page-image.png" height="200px" /></a>
 
 # POST `/file`
+
+- Execute OCR with file sent by `multipart/form-data`
 
 ```sh
 # Request
@@ -18,6 +22,8 @@ curl -XPOST "http://localhost:8080/file" \
 ```
 
 # POST `/base64`
+
+- Execute OCR with base64 encoded image data
 
 ```sh
 # Request
@@ -35,6 +41,8 @@ curl -XPOST "http://localhost:8080/base64" \
 ```
 
 # GET `/status`
+
+- Returns application version, if not dead :p
 
 ```sh
 # Request
