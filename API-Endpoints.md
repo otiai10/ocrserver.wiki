@@ -2,7 +2,7 @@
 
 - Render working example page with GUI
 
-<a href="https://ocr-example.herokuapp.com/"><img src="https://github.com/otiai10/ocrserver/blob/master/assets/page-image.png" height="200px" /></a>
+<img width="50%" src="https://user-images.githubusercontent.com/931554/36279290-7134626a-124b-11e8-8e47-d93b7122ea0d.png">
 
 # POST `/file`
 
