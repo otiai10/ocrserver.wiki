@@ -1,12 +1,14 @@
 # GET `/`
 
 - Render working example page with GUI
+- Response content-type: `text/html`
 
 <img width="50%" src="https://user-images.githubusercontent.com/931554/36279290-7134626a-124b-11e8-8e47-d93b7122ea0d.png">
 
 # POST `/file`
 
 - Execute OCR with file sent by `multipart/form-data`
+- Response content-type: `application/json`
 
 ```sh
 # Request
@@ -24,6 +26,7 @@ curl -XPOST "http://localhost:8080/file" \
 # POST `/base64`
 
 - Execute OCR with base64 encoded image data
+- Response content-type: `application/json`
 
 ```sh
 # Request
@@ -43,6 +46,7 @@ curl -XPOST "http://localhost:8080/base64" \
 # GET `/status`
 
 - Returns application version, if not dead :p
+- Response content-type: `application/json`
 
 ```sh
 # Request
